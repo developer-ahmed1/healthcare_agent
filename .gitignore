@@ -1,0 +1,17 @@
+.env
+.env.*
+!.env.example
+backend/.env
+backend/.env.*
+!backend/.env.example
+frontend/.env.local
+frontend/.env.*
+!frontend/.env.example
+__pycache__/
+*.pyc
+.next/
+node_modules/
+.DS_Store
+.vscode/
+.idea/
+*.log

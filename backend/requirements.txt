@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+pandas
+openpyxl
+pydantic
+python-dotenv
+mlflow
+requests
